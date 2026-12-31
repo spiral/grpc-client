@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/spiral/grpc-client/compare/1.0.0...1.0.1) (2026-12-31)
+
+
+### Code Refactoring
+
+* fix the new Psalm 7.60 issues ([#62](https://github.com/spiral/grpc-client/issues/62)) ([17c008a](https://github.com/spiral/grpc-client/commit/17c008a543b2b61d0b02ef5c13c62675da46e9e8))
+
 ## [1.0.0](https://github.com/spiral/grpc-client/compare/1.0.0-rc2...1.0.0) (2026-11-24)
 
 
