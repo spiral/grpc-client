@@ -95,6 +95,10 @@
         "infect:ci": [
             "@putenv XDEBUG_MODE=coverage",
             "infection --configuration=infection.json --threads=max --no-progress --show-mutations=0 --min-msi=85 --min-covered-msi=85"
+        ],
+        "infect:ci-diff": [
+            "@putenv XDEBUG_MODE=coverage",
+            "infection --configuration=infection.json --threads=max --no-progress --show-mutations=0 --min-msi=85 --min-covered-msi=85 --git-diff-lines --ignore-msi-with-no-mutations"
         ]
     },
     "extra": {
