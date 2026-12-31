@@ -97,6 +97,9 @@ final class ClassGenerator
         );
     }
 
+    /**
+     * @param \ReflectionClass<*> $class
+     */
     public static function renderParameterTypes(\ReflectionType $types, \ReflectionClass $class): string
     {
         if ($types instanceof \ReflectionNamedType) {
@@ -139,6 +142,9 @@ final class ClassGenerator
             : \var_export($param->getDefaultValue(), true);
     }
 
+    /**
+     * @param \ReflectionClass<*> $class
+     */
     public static function normalizeClassType(\ReflectionNamedType $type, \ReflectionClass $class): string
     {
         return match ($type->getName()) {
