@@ -1,21 +1,30 @@
 {
     "name": "spiral/grpc-client",
     "type": "library",
-    "description": "gRPC client",
-    "license": "MIT",
+    "description": "gRPC client for PHP with interceptors, retries and connection failover",
+    "keywords": [
+        "spiral",
+        "spiral-framework",
+        "grpc",
+        "grpc-client",
+        "protobuf",
+        "rpc",
+        "client"
+    ],
     "homepage": "https://spiral.dev",
-    "support": {
-        "issues": "https://github.com/spiral/grpc-client/issues",
-        "source": "https://github.com/spiral/grpc-client",
-        "docs": "https://spiral.dev/docs",
-        "chat": "https://discord.gg/V6EK4he"
-    },
+    "license": "MIT",
     "authors": [
         {
             "name": "Aleksei Gagarin",
             "homepage": "https://github.com/roxblnfk"
         }
     ],
+    "support": {
+        "issues": "https://github.com/spiral/grpc-client/issues",
+        "source": "https://github.com/spiral/grpc-client",
+        "docs": "https://spiral.dev/docs/grpc-client",
+        "chat": "https://discord.gg/spiralphp"
+    },
     "funding": [
         {
             "type": "github",
