@@ -28,7 +28,7 @@ final class ExecuteServiceInterceptors implements Interceptor
     #[\Override]
     public function intercept(CallContextInterface $context, HandlerInterface $handler): mixed
     {
-        $interceptors = Helper::getServiceConfig($context)?->interceptors ?? [];
+        $interceptors = Helper::getServiceConfig($context)->interceptors ?? [];
 
         return $interceptors === []
             ? $handler->handle($context)

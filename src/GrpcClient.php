@@ -31,7 +31,7 @@ final class GrpcClient
     /** @var list<ConnectionConfig> */
     private readonly array $connections;
 
-    /** @var list<InterceptorInterface|class-string<InterceptorInterface>|Autowire> */
+    /** @var list<InterceptorInterface|class-string<InterceptorInterface>|Autowire<*>> */
     private array $interceptors = [];
 
     private ?FactoryInterface $factory = null;
@@ -78,7 +78,7 @@ final class GrpcClient
     /**
      * Return a new instance with the given interceptors (replaces, not appends).
      *
-     * @param list<InterceptorInterface|class-string<InterceptorInterface>|Autowire> $interceptors
+     * @param list<InterceptorInterface|class-string<InterceptorInterface>|Autowire<*>> $interceptors
      */
     public function withInterceptors(array $interceptors): self
     {
@@ -156,7 +156,7 @@ final class GrpcClient
     }
 
     /**
-     * @param InterceptorInterface|class-string<InterceptorInterface>|Autowire $interceptor
+     * @param InterceptorInterface|class-string<InterceptorInterface>|Autowire<*> $interceptor
      */
     private function resolveInterceptor(
         InterceptorInterface|string|Autowire $interceptor,
