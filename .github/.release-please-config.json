@@ -4,7 +4,6 @@
     "packages": {
         ".": {
             "package-name": "grpc-client",
-            "release-as": "1.0.0",
             "changelog-path": "/CHANGELOG.md"
         }
     },
